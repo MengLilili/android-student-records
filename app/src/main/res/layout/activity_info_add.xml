@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Info_Add_Activity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:text="添加学生信息"
+        android:textSize="30sp"
+        android:textColor="#00668b"
+        android:gravity="center"/>
+
+    <TableRow
+        android:layout_height="80dp"
+        android:layout_width="match_parent"
+        android:gravity="bottom">
+
+        <TextView
+            android:layout_height="wrap_content"
+            android:layout_width="60dp"
+            android:gravity="center"
+            android:text="学 号:"
+            android:textColor="@color/black"
+            android:textSize="20sp"/>
+
+        <EditText
+            android:id="@+id/ed_input_Student_number"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:hint="请输入学号"
+            android:inputType="number"
+            android:textColor="@color/black"
+            android:textSize="20sp"/>
+
+    </TableRow>
+
+    <TableRow
+        android:layout_height="80dp"
+        android:layout_width="match_parent"
+        android:gravity="bottom">
+
+        <TextView
+            android:layout_height="wrap_content"
+            android:layout_width="60dp"
+            android:gravity="center"
+            android:text="姓 名:"
+            android:textColor="@color/black"
+            android:textSize="20sp"/>
+
+        <EditText
+            android:id="@+id/ed_input_student_name"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:inputType="text"
+            android:hint="请输入姓名"
+            android:textColor="@color/black"
+            android:textSize="20sp"/>
+
+    </TableRow>
+
+    <TableRow
+        android:layout_height="60dp"
+        android:layout_width="match_parent"
+        android:gravity="bottom">
+
+        <TextView
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="性 别:"
+            android:textColor="@color/black"
+            android:textSize="20sp" />
+
+        <RadioGroup
+            android:id="@+id/Ra_student_sex"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/Ra_student_man"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="男"
+                android:textSize="20sp"/>
+
+            <RadioButton
+                android:id="@+id/Ra_student_woman"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="女"
+                android:textSize="20sp"/>
+
+        </RadioGroup>
+
+    </TableRow>
+
+    <TableRow
+        android:layout_height="80dp"
+        android:layout_width="match_parent"
+        android:gravity="bottom">
+
+        <TextView
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="年 级:"
+            android:textColor="@color/black"
+            android:textSize="20sp" />
+
+        <EditText
+            android:id="@+id/ed_input_student_grade"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:hint="请输入年级"
+            android:inputType="text"
+            android:textColor="@color/black"
+            android:textSize="20sp"/>
+
+    </TableRow>
+
+    <TableRow
+        android:layout_height="60dp"
+        android:layout_width="match_parent"
+        android:gravity="bottom">
+
+        <TextView
+            android:layout_height="wrap_content"
+            android:layout_width="60dp"
+            android:gravity="center"
+            android:text="学 院:"
+            android:textColor="@color/black"
+            android:textSize="20sp"/>
+
+        <Spinner
+            android:id="@+id/Spinner_select"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:textSize="20sp"
+            android:spinnerMode="dropdown"/>
+
+    </TableRow>
+
+    <TableRow
+        android:layout_height="80dp"
+        android:layout_width="match_parent"
+        android:gravity="bottom">
+
+        <TextView
+            android:layout_height="wrap_content"
+            android:layout_width="60dp"
+            android:gravity="center"
+            android:text="专 业:"
+            android:textColor="@color/black"
+            android:textSize="20sp"/>
+
+        <EditText
+            android:id="@+id/ed_input_major"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:hint="请输入专业"
+            android:textColor="@color/black"
+            android:inputType="text"
+            android:textSize="20sp"/>
+
+    </TableRow>
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:layout_marginTop="20dp"
+        android:padding="10dp">
+
+        <Button
+            android:id="@+id/btn_add_student_manger"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_marginRight="30dp"
+            android:gravity="center"
+            android:text="添 加"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:background="@drawable/btn_shape"/>
+
+        <Button
+            android:id="@+id/btn_clear_student_manger"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:layout_columnWeight="1"
+            android:gravity="center"
+            android:text="清 空"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:background="@drawable/btn_shape"/>
+
+    </GridLayout>
+
+</LinearLayout>

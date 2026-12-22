@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Manger_Menu">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:text="主菜单"
+            android:textSize="30sp"
+            android:textColor="#00668b"
+            android:gravity="center"/>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:columnCount="2"
+            android:rowCount="1"
+            android:layout_marginTop="20dp"
+            android:layout_marginLeft="30dp"
+            android:layout_marginRight="30dp">
+
+            <ImageButton
+                android:id="@+id/Im_info_add"
+                android:layout_width="80dp"
+                android:layout_height="140dp"
+                android:layout_columnWeight="1"
+                android:layout_marginRight="60dp"
+                android:background="@drawable/info_add" />
+
+            <ImageButton
+                android:id="@+id/Im_info_delete"
+                android:layout_width="80dp"
+                android:layout_height="140dp"
+                android:layout_columnWeight="1"
+                android:background="@drawable/info_delete"
+                android:scaleType="center"/>
+
+        </GridLayout>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:columnCount="2"
+            android:rowCount="1">
+
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="200dp"
+                android:gravity="center"
+                android:layout_columnWeight="1"
+                android:text="增加学生信息"
+                android:textSize="20sp"/>
+
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="200dp"
+                android:gravity="center"
+                android:layout_columnWeight="1"
+                android:text="删除学生信息"
+                android:textSize="20sp"/>
+
+        </GridLayout>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:columnCount="2"
+            android:rowCount="1"
+            android:layout_marginTop="20dp"
+            android:layout_marginLeft="30dp"
+            android:layout_marginRight="30dp">
+
+            <ImageButton
+                android:id="@+id/Im_info_query"
+                android:layout_width="80dp"
+                android:layout_height="140dp"
+                android:layout_columnWeight="1"
+                android:layout_marginRight="60dp"
+                android:background="@drawable/info_query" />
+
+            <ImageButton
+                android:id="@+id/Im_info_update"
+                android:layout_width="80dp"
+                android:layout_height="140dp"
+                android:layout_columnWeight="1"
+                android:background="@drawable/info_update"
+                android:scaleType="center"/>
+
+        </GridLayout>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:columnCount="2"
+            android:rowCount="1">
+
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="200dp"
+                android:gravity="center"
+                android:layout_columnWeight="1"
+                android:text="查询学生信息"
+                android:textSize="20sp"/>
+
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="200dp"
+                android:gravity="center"
+                android:layout_columnWeight="1"
+                android:text="更新学生信息"
+                android:textSize="20sp"/>
+
+        </GridLayout>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:columnCount="2"
+            android:rowCount="1"
+            android:layout_marginTop="20dp"
+            android:layout_marginLeft="30dp"
+            android:layout_marginRight="30dp">
+
+            <ImageButton
+                android:id="@+id/Im_help"
+                android:layout_width="80dp"
+                android:layout_height="140dp"
+                android:layout_columnWeight="1"
+                android:layout_marginRight="60dp"
+                android:background="@drawable/help" />
+
+            <ImageButton
+                android:id="@+id/Im_quit"
+                android:layout_width="80dp"
+                android:layout_height="140dp"
+                android:layout_columnWeight="1"
+                android:background="@drawable/quit"
+                android:scaleType="center"/>
+
+        </GridLayout>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:columnCount="2"
+            android:rowCount="1">
+
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="200dp"
+                android:gravity="center"
+                android:layout_columnWeight="1"
+                android:text="帮助"
+                android:textSize="20sp"/>
+
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="200dp"
+                android:gravity="center"
+                android:layout_columnWeight="1"
+                android:text="退出登录"
+                android:textSize="20sp"/>
+
+        </GridLayout>
+
+
+    </LinearLayout>
+
+</LinearLayout>

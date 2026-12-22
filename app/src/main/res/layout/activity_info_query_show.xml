@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Info_Query_Show_Activity">
+
+    <ImageButton
+        android:id="@+id/Im_query_return_menu"
+        android:layout_width="40dp"
+        android:layout_height="30dp"
+        android:background="@drawable/return_menu"/>
+
+    <ListView
+        android:id="@+id/Li_query_show"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</LinearLayout>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Info_Query_Activity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:text="查询学生信息"
+        android:textSize="30sp"
+        android:textColor="#00668b"
+        android:gravity="center"/>
+
+    <TableRow
+        android:layout_height="100dp"
+        android:layout_width="match_parent"
+        android:gravity="bottom">
+
+        <TextView
+            android:layout_height="wrap_content"
+            android:layout_width="80dp"
+            android:gravity="center"
+            android:text="学 号:"
+            android:textColor="@color/black"
+            android:textSize="25sp"/>
+
+        <EditText
+            android:id="@+id/ed_query_Student_number"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:hint="请输入学号"
+            android:textColor="@color/black"
+            android:textSize="25sp"/>
+
+    </TableRow>
+
+    <TableRow
+        android:layout_height="100dp"
+        android:layout_width="match_parent"
+        android:gravity="bottom">
+
+        <TextView
+            android:layout_height="wrap_content"
+            android:layout_width="80dp"
+            android:gravity="center"
+            android:text="姓 名:"
+            android:textColor="@color/black"
+            android:textSize="25sp"/>
+
+        <EditText
+            android:id="@+id/ed_query_Student_name"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:hint="请输入姓名"
+            android:textColor="@color/black"
+            android:textSize="25sp"/>
+
+    </TableRow>
+
+    <Button
+        android:id="@+id/btn_query_student_manger"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:layout_marginTop="50dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:gravity="center"
+        android:text="查   询"
+        android:textColor="@color/white"
+        android:textSize="25sp"
+        android:background="@drawable/btn_shape"/>
+
+    <Button
+        android:id="@+id/btn_query_all_student_manger"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:layout_marginTop="50dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:gravity="center"
+        android:text="查   询   所   有"
+        android:textColor="@color/white"
+        android:textSize="25sp"
+        android:background="@drawable/btn_shape"/>
+
+    <ListView
+        android:id="@+id/Li_query"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+</LinearLayout>
